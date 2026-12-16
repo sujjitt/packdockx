@@ -1,0 +1,973 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PackDockX | Local Industrial Packaging &amp; 2-Hour Dock Rescue — Plainfield, IL</title>
+  <meta name="description" content="PackDockX supplies stretch film, RSC corrugated boxes, and carton sealing tape with zero-freight local delivery and 2-hour emergency dock rescue across Plainfield, Romeoville, Bolingbrook, Joliet, and Lockport." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            navy: {
+              DEFAULT: '#0B1F3A',
+              light: '#133159',
+              dark: '#071426',
+            },
+            safety: {
+              DEFAULT: '#F96302',
+              hover: '#E05600',
+              light: '#FFF3EB',
+            }
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-900 font-sans antialiased selection:bg-safety selection:text-white">
+
+  <!-- Top Utility Bar: Live Dock Hotline & Launch Status -->
+  <div class="bg-navy-dark text-white border-b border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs sm:text-sm">
+      <div class="flex items-center gap-2 font-semibold tracking-wide text-slate-200">
+        <span class="inline-flex h-2.5 w-2.5 rounded-full bg-safety animate-pulse"></span>
+        <span>COMING SOON TO PLAINFIELD, IL <span class="text-slate-400 font-normal hidden md:inline">(143rd St &amp; Route 30 Corridor)</span></span>
+      </div>
+      <div class="flex flex-wrap items-center justify-center gap-4 sm:gap-6 font-medium">
+        <a href="tel:6307086656" class="inline-flex items-center gap-1.5 text-white hover:text-safety transition-colors font-bold">
+          <svg class="w-4 h-4 text-safety" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" />
+          </svg>
+          <span>Dock Hotline: (630) 708-6656</span>
+        </a>
+        <span class="hidden sm:inline text-slate-600">|</span>
+        <a href="mailto:sujith@packdockx.com" class="inline-flex items-center gap-1.5 text-slate-300 hover:text-white transition-colors">
+          <svg class="w-4 h-4 text-safety" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" />
+          </svg>
+          <span>sujith@packdockx.com</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation Header -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
+      <!-- Custom SVG Logo + Wordmark -->
+      <a href="#" class="flex items-center gap-3.5 group focus:outline-none">
+        <div class="w-14 h-14 flex-shrink-0 transition-transform duration-200 group-hover:scale-105">
+          <!-- PackDockX Hexagon Loading Dock Emblem -->
+          <svg viewBox="0 0 200 210" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="PackDockX Loading Dock Logo">
+            <polygon points="100,8 184,56 184,154 100,202 16,154 16,56" fill="#ffffff" stroke="#0B1F3A" stroke-width="10" stroke-linejoin="round" />
+            <polygon points="100,20 173,62 173,148 100,190 27,148 27,62" fill="none" stroke="#5B7388" stroke-width="3" stroke-linejoin="round" />
+            <polygon points="36,152 164,152 100,189" fill="#0B1F3A" />
+            <!-- Open Warehouse Roll-up Dock Door -->
+            <rect x="56" y="48" width="88" height="92" fill="#10294A" stroke="#0B1F3A" stroke-width="4" />
+            <rect x="52" y="43" width="96" height="11" fill="#8FA3B4" stroke="#0B1F3A" stroke-width="3" />
+            <rect x="60" y="54" width="80" height="33" fill="#9FB2C2" stroke="#0B1F3A" stroke-width="2.5" />
+            <line x1="60" y1="61" x2="140" y2="61" stroke="#0B1F3A" stroke-width="2" />
+            <line x1="60" y1="68" x2="140" y2="68" stroke="#0B1F3A" stroke-width="2" />
+            <line x1="60" y1="75" x2="140" y2="75" stroke="#0B1F3A" stroke-width="2" />
+            <line x1="60" y1="82" x2="140" y2="82" stroke="#0B1F3A" stroke-width="2" />
+            <rect x="94" y="83" width="12" height="3" fill="#0B1F3A" />
+            <!-- Dock Leveler Plate -->
+            <polygon points="52,140 148,140 156,152 44,152" fill="#8FA3B4" stroke="#0B1F3A" stroke-width="3" stroke-linejoin="round" />
+            <!-- Wooden Pallet -->
+            <polygon points="68,133 100,145 132,133 100,122" fill="#C7955B" stroke="#0B1F3A" stroke-width="2.5" stroke-linejoin="round" />
+            <polygon points="68,133 100,145 100,150 68,138" fill="#A87943" stroke="#0B1F3A" stroke-width="2" />
+            <polygon points="132,133 100,145 100,150 132,138" fill="#8E6232" stroke="#0B1F3A" stroke-width="2" />
+            <!-- Cardboard Boxes on Pallet -->
+            <polygon points="72,102 100,113 128,102 100,92" fill="#D9A86C" stroke="#0B1F3A" stroke-width="2.5" stroke-linejoin="round" />
+            <polygon points="72,102 100,113 100,136 72,125" fill="#C49156" stroke="#0B1F3A" stroke-width="2.5" stroke-linejoin="round" />
+            <polygon points="128,102 100,113 100,136 128,125" fill="#B07D44" stroke="#0B1F3A" stroke-width="2.5" stroke-linejoin="round" />
+            <line x1="86" y1="97" x2="114" y2="107" stroke="#0B1F3A" stroke-width="2" />
+            <line x1="114" y1="97" x2="86" y2="107" stroke="#0B1F3A" stroke-width="2" />
+            <line x1="86" y1="107" x2="86" y2="130" stroke="#0B1F3A" stroke-width="2" />
+            <line x1="114" y1="107" x2="114" y2="130" stroke="#0B1F3A" stroke-width="2" />
+            <line x1="72" y1="114" x2="100" y2="125" stroke="#0B1F3A" stroke-width="2" />
+            <line x1="128" y1="114" x2="100" y2="125" stroke="#0B1F3A" stroke-width="2" />
+            <!-- Clear Stretch Film Overwrap -->
+            <polygon points="71,109 100,120 129,109 129,121 100,132 71,121" fill="#FFFFFF" fill-opacity="0.45" stroke="#E2E8F0" stroke-width="1.5" />
+            <!-- Brown Packing Tape Roll (Left) -->
+            <ellipse cx="44" cy="127" rx="11" ry="14" fill="#D4A36A" stroke="#0B1F3A" stroke-width="2.5" />
+            <ellipse cx="44" cy="127" rx="5.5" ry="7.5" fill="#FFFFFF" stroke="#0B1F3A" stroke-width="2" />
+            <polygon points="34,134 27,144 37,145 42,138" fill="#E5B880" stroke="#0B1F3A" stroke-width="2" stroke-linejoin="round" />
+            <!-- Clear Stretch Film Roll (Right) -->
+            <rect x="148" y="101" width="18" height="39" rx="2" fill="#E2E8F0" stroke="#0B1F3A" stroke-width="2.5" />
+            <ellipse cx="157" cy="101" rx="9" ry="3.5" fill="#CBD5E1" stroke="#0B1F3A" stroke-width="2" />
+            <ellipse cx="157" cy="101" rx="4" ry="1.8" fill="#C7955B" stroke="#0B1F3A" stroke-width="1.5" />
+            <line x1="152" y1="108" x2="162" y2="118" stroke="#FFFFFF" stroke-width="2" />
+            <line x1="152" y1="116" x2="162" y2="126" stroke="#FFFFFF" stroke-width="2" />
+          </svg>
+        </div>
+        <div>
+          <div class="text-xl sm:text-2xl font-black tracking-tight text-navy leading-none">
+            PACK DOCK <span class="text-safety">X</span>
+          </div>
+          <div class="text-[10px] sm:text-[11px] font-bold tracking-wider text-slate-600 uppercase mt-1">
+            STRETCH FILM • BOXES • TAPE • LOCAL SUPPLY
+          </div>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden md:flex items-center gap-7 text-sm font-semibold text-slate-700">
+        <a href="#advantages" class="hover:text-navy transition-colors">Why PackDockX</a>
+        <a href="#catalog" class="hover:text-navy transition-colors">Core Stock SKUs</a>
+        <a href="#corridor" class="hover:text-navy transition-colors">Service Corridor</a>
+        <a href="#quote-section" class="inline-flex items-center gap-2 bg-navy hover:bg-navy-light text-white px-4 py-2.5 rounded-lg font-bold transition-all shadow-sm">
+          <span>Quote / Sample Drop</span>
+          <span id="nav-cart-badge" class="hidden bg-safety text-white text-xs font-extrabold px-2 py-0.5 rounded-full">0</span>
+        </a>
+      </nav>
+
+      <!-- Mobile Quick CTA -->
+      <div class="flex md:hidden items-center gap-2">
+        <a href="#quote-section" class="inline-flex items-center gap-1.5 bg-safety hover:bg-safety-hover text-white text-xs font-extrabold px-3.5 py-2.5 rounded-lg shadow-sm">
+          <span>Quote</span>
+          <span id="mobile-cart-badge" class="hidden bg-navy text-white text-[11px] font-extrabold px-1.5 py-0.5 rounded-full">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative bg-navy text-white overflow-hidden">
+    <!-- Subtle Industrial Grid Background -->
+    <div class="absolute inset-0 opacity-10 pointer-events-none" style="background-image: radial-gradient(#ffffff 1px, transparent 1px); background-size: 24px 24px;"></div>
+    <div class="absolute right-0 top-0 bottom-0 w-1/3 bg-gradient-to-l from-safety/15 to-transparent pointer-events-none"></div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 lg:py-24">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        <!-- Left Column: Headline & Value Proposition -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex flex-wrap items-center gap-2 bg-navy-light border border-slate-700 px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-bold text-orange-300">
+            <span class="bg-safety text-white px-2 py-0.5 rounded text-[11px] uppercase tracking-wider">Coming Soon</span>
+            <span>Plainfield, IL • 143rd St &amp; Route 30 Corridor</span>
+          </div>
+
+          <h1 class="text-3xl sm:text-5xl lg:text-[52px] font-black tracking-tight leading-[1.08] text-white">
+            2-Hour Emergency Dock Rescue &amp; <span class="text-safety">Zero-Freight</span> Packaging Supply.
+          </h1>
+
+          <p class="text-base sm:text-lg text-slate-300 max-w-2xl leading-relaxed">
+            Local stretch film, RSC corrugated shipping boxes, and industrial sealing tape staged right here in Plainfield. Keep your shipping lines moving without LTL freight surcharges, minimum order headaches, or 3-day catalog delays.
+          </p>
+
+          <!-- Primary CTA Buttons -->
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 pt-2">
+            <a href="#quote-section" onclick="setUrgencyMode('emergency')" class="inline-flex items-center justify-center gap-2.5 bg-safety hover:bg-safety-hover text-white font-extrabold text-base px-6 py-4 rounded-xl shadow-lg shadow-orange-950/40 transition-all">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z" />
+              </svg>
+              <span>Request Emergency Rescue / Quote</span>
+            </a>
+            <a href="#catalog" class="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/15 text-white border border-slate-600 font-bold text-base px-6 py-4 rounded-xl transition-all">
+              <span>View Core Stock SKUs</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 13.5L12 21m0 0l-7.5-7.5M12 21V3" />
+              </svg>
+            </a>
+          </div>
+
+          <!-- Live Dock Hotline Badge -->
+          <div class="pt-3">
+            <div class="inline-flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-4 bg-navy-dark/90 border border-slate-700/90 rounded-xl px-4 py-3 text-xs sm:text-sm">
+              <span class="font-extrabold uppercase tracking-wider text-safety">Live Dock Hotline:</span>
+              <div class="flex flex-wrap items-center gap-3 font-semibold text-white">
+                <a href="tel:6307086656" class="hover:text-safety transition-colors underline decoration-safety/60 underline-offset-4">(630) 708-6656</a>
+                <span class="text-slate-600">|</span>
+                <a href="mailto:sujith@packdockx.com" class="hover:text-safety transition-colors">sujith@packdockx.com</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Industrial Dispatch & Readiness Card -->
+        <div class="lg:col-span-5">
+          <div class="bg-white text-slate-900 rounded-2xl p-6 sm:p-7 shadow-2xl border-t-4 border-safety">
+            <div class="flex items-center justify-between border-b border-slate-200 pb-4 mb-5">
+              <div>
+                <div class="text-xs font-extrabold uppercase tracking-wider text-safety">Plainfield Staging Depot</div>
+                <h2 class="text-xl font-black text-navy mt-0.5">Dock Readiness Spec Sheet</h2>
+              </div>
+              <span class="bg-emerald-50 text-emerald-700 border border-emerald-200 text-xs font-extrabold px-2.5 py-1 rounded-md">
+                COI &amp; W-9 ON FILE
+              </span>
+            </div>
+
+            <ul class="space-y-3.5 text-sm">
+              <li class="flex items-start gap-3">
+                <span class="mt-0.5 flex-shrink-0 w-5 h-5 rounded-md bg-navy text-white flex items-center justify-center text-xs font-bold">1</span>
+                <div>
+                  <span class="font-bold text-navy">2-Hour Emergency Dock Drops:</span>
+                  <span class="text-slate-600"> Direct van/box-truck drop to your bay door when a line runs out mid-shift.</span>
+                </div>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="mt-0.5 flex-shrink-0 w-5 h-5 rounded-md bg-navy text-white flex items-center justify-center text-xs font-bold">2</span>
+                <div>
+                  <span class="font-bold text-navy">$0 Local Freight Fees:</span>
+                  <span class="text-slate-600"> Scheduled local route delivery across Plainfield, Romeoville, Bolingbrook, Joliet &amp; Lockport.</span>
+                </div>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="mt-0.5 flex-shrink-0 w-5 h-5 rounded-md bg-navy text-white flex items-center justify-center text-xs font-bold">3</span>
+                <div>
+                  <span class="font-bold text-navy">No Minimums • P-Card &amp; Net-30:</span>
+                  <span class="text-slate-600"> Order 1 case of tape or 2 pallets of wrap—pay by corporate P-card or Net-30 invoice.</span>
+                </div>
+              </li>
+            </ul>
+
+            <div class="mt-6 pt-5 border-t border-slate-200 flex items-center justify-between gap-3">
+              <div>
+                <div class="text-[11px] font-bold uppercase tracking-wider text-slate-500">Direct Operations Desk</div>
+                <div class="text-sm font-extrabold text-navy">Sujith Kollerkandy • Founder</div>
+              </div>
+              <a href="#quote-section" onclick="setUrgencyMode('sample')" class="bg-slate-100 hover:bg-slate-200 text-navy font-bold text-xs px-3.5 py-2.5 rounded-lg transition-colors">
+                Book Free Sample Drop →
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Core Value Pillars -->
+  <section id="advantages" class="py-14 sm:py-16 bg-white border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-10">
+        <div class="text-xs font-extrabold uppercase tracking-wider text-safety">Built for Mid-Sized Warehouses, Co-Packers &amp; Plants</div>
+        <h2 class="text-2xl sm:text-3xl font-black text-navy mt-1">Stop Paying $150+ LTL Freight on Routine Consumables</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- Pillar 1 -->
+        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 sm:p-7 hover:border-navy/30 transition-all">
+          <div class="w-12 h-12 rounded-xl bg-navy text-white flex items-center justify-center mb-5 shadow-sm">
+            <svg class="w-6 h-6 text-safety" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 18.75a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h6m-9 0H3.375a1.125 1.125 0 01-1.125-1.125V14.25m17.25 4.5a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h1.125c.621 0 1.129-.504 1.09-1.124a17.902 17.902 0 00-3.213-9.193 2.056 2.056 0 00-1.58-.86H14.25M16.5 18.75h-2.25m0-11.177v-.958c0-.568-.422-1.048-.987-1.106a48.554 48.554 0 00-10.026 0 1.106 1.106 0 00-.987 1.106v7.635m12-6.677v6.677m0 4.5v-4.5m0 0h-12" />
+            </svg>
+          </div>
+          <h3 class="text-lg font-extrabold text-navy mb-2">Zero-Freight Local Route Delivery</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Because we stage inventory right off 143rd St &amp; Route 30 in Plainfield, you never get hit with surprise LTL liftgate fees, fuel surcharges, or pallet shipping markups.
+          </p>
+        </div>
+
+        <!-- Pillar 2 -->
+        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 sm:p-7 hover:border-navy/30 transition-all">
+          <div class="w-12 h-12 rounded-xl bg-navy text-white flex items-center justify-center mb-5 shadow-sm">
+            <svg class="w-6 h-6 text-safety" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+          </div>
+          <h3 class="text-lg font-extrabold text-navy mb-2">2-Hour Emergency Dock Rescue</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Unexpected e-commerce spike, missed national carrier delivery, or a Friday afternoon box shortage? Call our direct Dock Hotline for rapid replenishment right to your bay.
+          </p>
+        </div>
+
+        <!-- Pillar 3 -->
+        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 sm:p-7 hover:border-navy/30 transition-all">
+          <div class="w-12 h-12 rounded-xl bg-navy text-white flex items-center justify-center mb-5 shadow-sm">
+            <svg class="w-6 h-6 text-safety" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z" />
+            </svg>
+          </div>
+          <h3 class="text-lg font-extrabold text-navy mb-2">No Minimums &amp; P-Card / Net-30 Ready</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Buy by the bundle, case, or full pallet—plus local Will-Call pickup. Instant P-Card checkout for emergency spots or fast Net-30 onboarding with W-9 &amp; $2M COI on file.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Core Stock Catalog -->
+  <section id="catalog" class="py-16 sm:py-20 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+        <div>
+          <div class="text-xs font-extrabold uppercase tracking-wider text-safety">Opening Local Inventory Lineup</div>
+          <h2 class="text-2xl sm:text-4xl font-black text-navy mt-1">Core Stock SKUs Ready for Dock Drops</h2>
+          <p class="text-sm sm:text-base text-slate-600 mt-2 max-w-2xl">
+            Filter our Plainfield floor stock below and click <strong class="text-navy">+ Add to Quote Request</strong> to build a custom local rate sheet or reserve opening pallet inventory.
+          </p>
+        </div>
+
+        <!-- Category Filter Tabs -->
+        <div class="flex flex-wrap gap-2" role="tablist" aria-label="Product categories">
+          <button type="button" onclick="filterCatalog('all')" data-filter="all" class="filter-btn bg-navy text-white px-4 py-2.5 rounded-xl text-sm font-bold transition-all shadow-sm">
+            All SKUs
+          </button>
+          <button type="button" onclick="filterCatalog('wrap')" data-filter="wrap" class="filter-btn bg-white text-slate-700 hover:bg-slate-100 border border-slate-200 px-4 py-2.5 rounded-xl text-sm font-bold transition-all">
+            Stretch Wrap
+          </button>
+          <button type="button" onclick="filterCatalog('boxes')" data-filter="boxes" class="filter-btn bg-white text-slate-700 hover:bg-slate-100 border border-slate-200 px-4 py-2.5 rounded-xl text-sm font-bold transition-all">
+            RSC Shipping Boxes
+          </button>
+          <button type="button" onclick="filterCatalog('tape')" data-filter="tape" class="filter-btn bg-white text-slate-700 hover:bg-slate-100 border border-slate-200 px-4 py-2.5 rounded-xl text-sm font-bold transition-all">
+            Carton Sealing Tape
+          </button>
+        </div>
+      </div>
+
+      <!-- Product Cards Grid (Populated via JS for clean state sync) -->
+      <div id="catalog-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+
+      <!-- Selected Quote Bar Banner -->
+      <div id="quote-tray-banner" class="hidden mt-8 bg-navy text-white rounded-2xl p-5 sm:p-6 shadow-lg border-l-4 border-safety flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+        <div>
+          <div class="text-xs font-extrabold uppercase tracking-wider text-safety">Selected for Quote / Sample Drop</div>
+          <div id="quote-tray-summary" class="text-sm sm:text-base font-bold mt-0.5">0 SKUs selected</div>
+        </div>
+        <a href="#quote-section" class="bg-safety hover:bg-safety-hover text-white font-extrabold text-sm px-5 py-3 rounded-xl transition-colors whitespace-nowrap">
+          Complete Quote Request ↓
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Service Corridor & Coverage Breakdown -->
+  <section id="corridor" class="py-16 sm:py-20 bg-white border-y border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <!-- Left: Zone Breakdown -->
+        <div class="lg:col-span-6 space-y-6">
+          <div>
+            <div class="text-xs font-extrabold uppercase tracking-wider text-safety">Will County &amp; I-55 / I-80 Corridor</div>
+            <h2 class="text-2xl sm:text-3xl font-black text-navy mt-1">Local Dispatch Radius &amp; Dock Response Times</h2>
+            <p class="text-sm sm:text-base text-slate-600 mt-2">
+              Positioned right off <strong class="text-navy">143rd Street &amp; Route 30 in Plainfield</strong>, our local fleet reaches nearby industrial parks in minutes—not days.
+            </p>
+          </div>
+
+          <div class="space-y-3">
+            <!-- Zone 1 -->
+            <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 flex items-center justify-between gap-4">
+              <div>
+                <div class="flex items-center gap-2">
+                  <span class="w-2.5 h-2.5 rounded-full bg-safety"></span>
+                  <h3 class="font-extrabold text-navy">Plainfield (Home Hub)</h3>
+                </div>
+                <p class="text-xs sm:text-sm text-slate-600 mt-1">143rd St, Van Dyke Rd, Rhea Dr, Industrial Dr &amp; Route 59/30 parks</p>
+              </div>
+              <span class="flex-shrink-0 bg-safety-light text-safety border border-orange-200 text-xs font-extrabold px-3 py-1.5 rounded-lg">
+                30–60 Min Drop
+              </span>
+            </div>
+
+            <!-- Zone 2 -->
+            <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 flex items-center justify-between gap-4">
+              <div>
+                <div class="flex items-center gap-2">
+                  <span class="w-2.5 h-2.5 rounded-full bg-navy"></span>
+                  <h3 class="font-extrabold text-navy">Romeoville &amp; Bolingbrook</h3>
+                </div>
+                <p class="text-xs sm:text-sm text-slate-600 mt-1">I-55 Corridor, Weber Rd, Crossroads Pkwy, Marquette Dr &amp; Remington Blvd</p>
+              </div>
+              <span class="flex-shrink-0 bg-slate-200/80 text-navy text-xs font-extrabold px-3 py-1.5 rounded-lg">
+                60–90 Min Drop
+              </span>
+            </div>
+
+            <!-- Zone 3 -->
+            <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 flex items-center justify-between gap-4">
+              <div>
+                <div class="flex items-center gap-2">
+                  <span class="w-2.5 h-2.5 rounded-full bg-navy"></span>
+                  <h3 class="font-extrabold text-navy">Joliet, Crest Hill &amp; Lockport</h3>
+                </div>
+                <p class="text-xs sm:text-sm text-slate-600 mt-1">Laraway Rd, CenterPoint, Cherry Hill, Mills Rd &amp; I-80 industrial corridors</p>
+              </div>
+              <span class="flex-shrink-0 bg-slate-200/80 text-navy text-xs font-extrabold px-3 py-1.5 rounded-lg">
+                90–120 Min Drop
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Visual Vector Corridor Schematic Map -->
+        <div class="lg:col-span-6">
+          <div class="bg-navy rounded-2xl p-6 sm:p-8 text-white shadow-xl border border-slate-800">
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-xs font-extrabold uppercase tracking-wider text-safety">Corridor Coverage Schematic</span>
+              <span class="text-xs font-semibold text-slate-400">Zero-Freight Local Zone</span>
+            </div>
+
+            <!-- Clean Vector Corridor Map SVG -->
+            <svg viewBox="0 0 500 330" class="w-full h-auto rounded-xl bg-navy-dark border border-slate-800 p-2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Plainfield, Romeoville, Bolingbrook, Joliet, and Lockport service corridor map">
+              <!-- Concentric Radius Rings centered on Plainfield Hub (195, 165) -->
+              <circle cx="195" cy="165" r="145" fill="none" stroke="#1E3A5F" stroke-width="1.5" stroke-dasharray="6 6" />
+              <circle cx="195" cy="165" r="95" fill="none" stroke="#284B78" stroke-width="1.5" stroke-dasharray="4 4" />
+              <circle cx="195" cy="165" r="48" fill="#F96302" fill-opacity="0.14" stroke="#F96302" stroke-width="1.5" />
+
+              <!-- Highway Corridors (I-55, I-80, Route 30, Route 59) -->
+              <!-- I-55 Diagonal -->
+              <path d="M 155 315 L 255 185 L 395 25" fill="none" stroke="#475569" stroke-width="5" stroke-linecap="round" />
+              <text x="332" y="75" fill="#94A3B8" font-size="11" font-weight="800" font-family="Inter, sans-serif">I-55</text>
+
+              <!-- I-80 East-West -->
+              <path d="M 40 265 L 460 250" fill="none" stroke="#475569" stroke-width="5" stroke-linecap="round" />
+              <text x="425" y="240" fill="#94A3B8" font-size="11" font-weight="800" font-family="Inter, sans-serif">I-80</text>
+
+              <!-- Route 59 North-South -->
+              <path d="M 195 20 L 195 295" fill="none" stroke="#334155" stroke-width="3" stroke-dasharray="3 3" />
+              <text x="202" y="34" fill="#64748B" font-size="10" font-weight="700" font-family="Inter, sans-serif">RT 59</text>
+
+              <!-- Route 30 Diagonal -->
+              <path d="M 75 75 L 270 255" fill="none" stroke="#334155" stroke-width="3" stroke-dasharray="3 3" />
+              <text x="80" y="68" fill="#64748B" font-size="10" font-weight="700" font-family="Inter, sans-serif">RT 30</text>
+
+              <!-- Bolingbrook Node -->
+              <circle cx="365" cy="60" r="8" fill="#0B1F3A" stroke="#FFFFFF" stroke-width="2.5" />
+              <text x="378" y="64" fill="#FFFFFF" font-size="13" font-weight="800" font-family="Inter, sans-serif">Bolingbrook</text>
+
+              <!-- Romeoville Node -->
+              <circle cx="305" cy="122" r="8" fill="#0B1F3A" stroke="#FFFFFF" stroke-width="2.5" />
+              <text x="318" y="126" fill="#FFFFFF" font-size="13" font-weight="800" font-family="Inter, sans-serif">Romeoville</text>
+
+              <!-- Lockport Node -->
+              <circle cx="315" cy="195" r="8" fill="#0B1F3A" stroke="#FFFFFF" stroke-width="2.5" />
+              <text x="328" y="199" fill="#FFFFFF" font-size="13" font-weight="800" font-family="Inter, sans-serif">Lockport</text>
+
+              <!-- Joliet Node -->
+              <circle cx="265" cy="260" r="8" fill="#0B1F3A" stroke="#FFFFFF" stroke-width="2.5" />
+              <text x="278" y="264" fill="#FFFFFF" font-size="13" font-weight="800" font-family="Inter, sans-serif">Joliet</text>
+
+              <!-- Plainfield Hub Pin (Center) -->
+              <circle cx="195" cy="165" r="13" fill="#F96302" stroke="#FFFFFF" stroke-width="3" />
+              <rect x="44" y="146" width="134" height="38" rx="6" fill="#0B1F3A" stroke="#F96302" stroke-width="2" />
+              <text x="54" y="163" fill="#FFFFFF" font-size="12" font-weight="900" font-family="Inter, sans-serif">PLAINFIELD HUB</text>
+              <text x="54" y="177" fill="#FDBA74" font-size="10" font-weight="700" font-family="Inter, sans-serif">143rd St &amp; Rt 30</text>
+            </svg>
+
+            <div class="mt-4 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-300">
+              <span>• Free scheduled route delivery in all 5 cities</span>
+              <span class="font-bold text-safety">• Local Will-Call available in Plainfield</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Quote & Early-Access / Sample Drop Request Form -->
+  <section id="quote-section" class="py-16 sm:py-20 bg-slate-100">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-white rounded-2xl shadow-xl border border-slate-200 overflow-hidden">
+        <!-- Form Header -->
+        <div class="bg-navy text-white px-6 sm:px-10 py-7 border-b-4 border-safety">
+          <div class="text-xs font-extrabold uppercase tracking-wider text-safety">Direct Local Dispatch &amp; Pre-Launch Stock Reservation</div>
+          <h2 class="text-2xl sm:text-3xl font-black mt-1">Request a Quote, Sample Drop, or Emergency Rescue</h2>
+          <p class="text-sm text-slate-300 mt-1.5">
+            Tell us what sizes your facility burns through most—we will send zero-freight local pricing or drop free test rolls right at your receiving desk.
+          </p>
+        </div>
+
+        <!-- Form Body -->
+        <form id="quote-form" class="p-6 sm:p-10 space-y-6">
+          <!-- Urgency / Request Type Toggle -->
+          <div>
+            <label class="block text-xs font-extrabold uppercase tracking-wider text-slate-700 mb-2.5">
+              1. Select Dispatch Priority
+            </label>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+              <button type="button" onclick="setUrgencyMode('route')" id="btn-mode-route" class="urgency-btn text-left p-4 rounded-xl border-2 border-navy bg-navy/5 transition-all">
+                <div class="flex items-center justify-between">
+                  <span class="font-extrabold text-sm text-navy">Standard Route Delivery</span>
+                  <span class="w-3 h-3 rounded-full bg-navy"></span>
+                </div>
+                <p class="text-xs text-slate-600 mt-1">Zero-freight scheduled pallet or case drop</p>
+              </button>
+
+              <button type="button" onclick="setUrgencyMode('emergency')" id="btn-mode-emergency" class="urgency-btn text-left p-4 rounded-xl border-2 border-slate-200 bg-white hover:border-safety/60 transition-all">
+                <div class="flex items-center justify-between">
+                  <span class="font-extrabold text-sm text-navy">2-Hour Emergency Rescue</span>
+                  <span class="w-3 h-3 rounded-full bg-safety"></span>
+                </div>
+                <p class="text-xs text-slate-600 mt-1">Urgent same-shift replenishment to dock</p>
+              </button>
+
+              <button type="button" onclick="setUrgencyMode('sample')" id="btn-mode-sample" class="urgency-btn text-left p-4 rounded-xl border-2 border-slate-200 bg-white hover:border-navy/40 transition-all">
+                <div class="flex items-center justify-between">
+                  <span class="font-extrabold text-sm text-navy">Free Sample / Rate Sheet</span>
+                  <span class="w-3 h-3 rounded-full bg-emerald-600"></span>
+                </div>
+                <p class="text-xs text-slate-600 mt-1">Test rolls of wrap/tape + local quote</p>
+              </button>
+            </div>
+            <input type="hidden" id="urgency-input" name="urgency" value="Standard Route Delivery" />
+          </div>
+
+          <!-- Selected SKUs Box -->
+          <div>
+            <div class="flex items-center justify-between mb-2">
+              <label for="selected-items-notes" class="block text-xs font-extrabold uppercase tracking-wider text-slate-700">
+                2. Selected SKUs &amp; Estimated Usage
+              </label>
+              <button type="button" onclick="clearSelectedSkus()" id="clear-skus-btn" class="hidden text-xs font-bold text-safety hover:underline">
+                Clear selected SKUs
+              </button>
+            </div>
+
+            <!-- Interactive Pills for Catalog Items -->
+            <div id="selected-pills-container" class="flex flex-wrap gap-2 mb-2.5 min-h-[28px]">
+              <span class="text-xs text-slate-500 italic">No SKUs clicked from catalog yet — select above or type your sizes below.</span>
+            </div>
+
+            <textarea id="selected-items-notes" rows="3" placeholder="Example: 2 pallets of 20&quot; 80ga machine wrap per month, 10 cases of 2&quot; hot-melt tape, and 18x12x12 RSC boxes..." class="w-full rounded-xl border border-slate-300 px-4 py-3 text-sm text-slate-900 placeholder:text-slate-400 focus:border-navy focus:ring-2 focus:ring-navy/20 focus:outline-none"></textarea>
+          </div>
+
+          <!-- Facility & Contact Details -->
+          <div>
+            <label class="block text-xs font-extrabold uppercase tracking-wider text-slate-700 mb-3">
+              3. Facility &amp; Receiving Contact Info
+            </label>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="company-name" class="block text-xs font-bold text-slate-700 mb-1">Company / Facility Name *</label>
+                <input type="text" id="company-name" required placeholder="e.g., Midwest Precision Manufacturing" class="w-full rounded-xl border border-slate-300 px-4 py-3 text-sm focus:border-navy focus:ring-2 focus:ring-navy/20 focus:outline-none" />
+              </div>
+              <div>
+                <label for="facility-city" class="block text-xs font-bold text-slate-700 mb-1">Facility City *</label>
+                <select id="facility-city" class="w-full rounded-xl border border-slate-300 px-4 py-3 text-sm bg-white focus:border-navy focus:ring-2 focus:ring-navy/20 focus:outline-none">
+                  <option value="Plainfield, IL">Plainfield, IL</option>
+                  <option value="Romeoville, IL">Romeoville, IL</option>
+                  <option value="Bolingbrook, IL">Bolingbrook, IL</option>
+                  <option value="Joliet, IL">Joliet, IL</option>
+                  <option value="Lockport, IL">Lockport, IL</option>
+                  <option value="Other Will / DuPage County">Other Nearby Will / DuPage Corridor</option>
+                </select>
+              </div>
+              <div>
+                <label for="contact-name" class="block text-xs font-bold text-slate-700 mb-1">Your Name &amp; Role *</label>
+                <input type="text" id="contact-name" required placeholder="e.g., Mike R. — Shipping Supervisor" class="w-full rounded-xl border border-slate-300 px-4 py-3 text-sm focus:border-navy focus:ring-2 focus:ring-navy/20 focus:outline-none" />
+              </div>
+              <div>
+                <label for="contact-phone-email" class="block text-xs font-bold text-slate-700 mb-1">Direct Phone or Work Email *</label>
+                <input type="text" id="contact-phone-email" required placeholder="(815) 555-0199 or mike@company.com" class="w-full rounded-xl border border-slate-300 px-4 py-3 text-sm focus:border-navy focus:ring-2 focus:ring-navy/20 focus:outline-none" />
+              </div>
+            </div>
+          </div>
+
+          <!-- Submit Row -->
+          <div class="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-4 border-t border-slate-200">
+            <div class="text-xs text-slate-500">
+              Need immediate same-hour dispatch? Call or text <a href="tel:6307086656" class="font-extrabold text-navy hover:text-safety">(630) 708-6656</a> directly.
+            </div>
+            <button type="submit" class="bg-safety hover:bg-safety-hover text-white font-extrabold text-sm sm:text-base px-7 py-4 rounded-xl shadow-md transition-all cursor-pointer">
+              Send Local Quote / Dock Request
+            </button>
+          </div>
+        </form>
+
+        <!-- Instant Confirmation Banner (Hidden until submit) -->
+        <div id="form-confirmation" class="hidden p-8 sm:p-10 bg-emerald-50 border-t border-emerald-200">
+          <div class="flex flex-col sm:flex-row items-start gap-4">
+            <div class="w-12 h-12 rounded-xl bg-emerald-600 text-white flex items-center justify-center flex-shrink-0">
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" />
+              </svg>
+            </div>
+            <div class="space-y-2 flex-1">
+              <div class="text-xs font-extrabold uppercase tracking-wider text-emerald-700">Request Logged with Plainfield Dispatch</div>
+              <h3 id="confirm-title" class="text-xl font-black text-navy">Thank you! Your PackDockX request has been received.</h3>
+              <p id="confirm-body" class="text-sm text-slate-700 leading-relaxed"></p>
+              <div class="pt-3 flex flex-wrap items-center gap-3">
+                <a href="tel:6307086656" class="inline-flex items-center gap-2 bg-navy text-white text-xs font-extrabold px-4 py-2.5 rounded-lg hover:bg-navy-light transition-colors">
+                  <span>Call Dock Hotline: (630) 708-6656</span>
+                </a>
+                <button type="button" onclick="resetQuoteForm()" class="text-xs font-bold text-slate-600 hover:text-navy underline">
+                  Submit another facility request
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Industrial Footer with Matching SVG Logo -->
+  <footer class="bg-navy-dark text-white border-t-4 border-safety">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-14">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-start pb-10 border-b border-slate-800">
+        <!-- Brand Column -->
+        <div class="md:col-span-5 space-y-4">
+          <div class="flex items-center gap-3.5">
+            <div class="w-14 h-14 flex-shrink-0 bg-white rounded-xl p-1">
+              <svg viewBox="0 0 200 210" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="PackDockX Footer Logo">
+                <polygon points="100,8 184,56 184,154 100,202 16,154 16,56" fill="#ffffff" stroke="#0B1F3A" stroke-width="10" stroke-linejoin="round" />
+                <polygon points="100,20 173,62 173,148 100,190 27,148 27,62" fill="none" stroke="#5B7388" stroke-width="3" stroke-linejoin="round" />
+                <polygon points="36,152 164,152 100,189" fill="#0B1F3A" />
+                <rect x="56" y="48" width="88" height="92" fill="#10294A" stroke="#0B1F3A" stroke-width="4" />
+                <rect x="52" y="43" width="96" height="11" fill="#8FA3B4" stroke="#0B1F3A" stroke-width="3" />
+                <rect x="60" y="54" width="80" height="33" fill="#9FB2C2" stroke="#0B1F3A" stroke-width="2.5" />
+                <line x1="60" y1="61" x2="140" y2="61" stroke="#0B1F3A" stroke-width="2" />
+                <line x1="60" y1="68" x2="140" y2="68" stroke="#0B1F3A" stroke-width="2" />
+                <line x1="60" y1="75" x2="140" y2="75" stroke="#0B1F3A" stroke-width="2" />
+                <line x1="60" y1="82" x2="140" y2="82" stroke="#0B1F3A" stroke-width="2" />
+                <rect x="94" y="83" width="12" height="3" fill="#0B1F3A" />
+                <polygon points="52,140 148,140 156,152 44,152" fill="#8FA3B4" stroke="#0B1F3A" stroke-width="3" stroke-linejoin="round" />
+                <polygon points="68,133 100,145 132,133 100,122" fill="#C7955B" stroke="#0B1F3A" stroke-width="2.5" stroke-linejoin="round" />
+                <polygon points="72,102 100,113 128,102 100,92" fill="#D9A86C" stroke="#0B1F3A" stroke-width="2.5" stroke-linejoin="round" />
+                <polygon points="72,102 100,113 100,136 72,125" fill="#C49156" stroke="#0B1F3A" stroke-width="2.5" stroke-linejoin="round" />
+                <polygon points="128,102 100,113 100,136 128,125" fill="#B07D44" stroke="#0B1F3A" stroke-width="2.5" stroke-linejoin="round" />
+                <polygon points="71,109 100,120 129,109 129,121 100,132 71,121" fill="#FFFFFF" fill-opacity="0.45" stroke="#E2E8F0" stroke-width="1.5" />
+                <ellipse cx="44" cy="127" rx="11" ry="14" fill="#D4A36A" stroke="#0B1F3A" stroke-width="2.5" />
+                <ellipse cx="44" cy="127" rx="5.5" ry="7.5" fill="#FFFFFF" stroke="#0B1F3A" stroke-width="2" />
+                <rect x="148" y="101" width="18" height="39" rx="2" fill="#E2E8F0" stroke="#0B1F3A" stroke-width="2.5" />
+              </svg>
+            </div>
+            <div>
+              <div class="text-2xl font-black tracking-tight text-white leading-none">
+                PACK DOCK <span class="text-safety">X</span>
+              </div>
+              <div class="text-[11px] font-bold tracking-wider text-slate-400 uppercase mt-1">
+                STRETCH FILM • BOXES • TAPE • LOCAL SUPPLY
+              </div>
+            </div>
+          </div>
+          <p class="text-sm text-slate-400 leading-relaxed max-w-md">
+            Express local industrial packaging distributor serving Plainfield, Romeoville, Bolingbrook, Joliet, and Lockport. Zero LTL freight fees and 2-hour emergency dock drops.
+          </p>
+        </div>
+
+        <!-- Service Corridor Column -->
+        <div class="md:col-span-3 space-y-2.5 text-sm">
+          <div class="text-xs font-extrabold uppercase tracking-wider text-safety">Service Corridor</div>
+          <ul class="space-y-1.5 text-slate-300">
+            <li>Plainfield, IL (143rd St &amp; Rt 30)</li>
+            <li>Romeoville, IL</li>
+            <li>Bolingbrook, IL</li>
+            <li>Joliet &amp; Crest Hill, IL</li>
+            <li>Lockport, IL</li>
+          </ul>
+        </div>
+
+        <!-- Direct Contact Column -->
+        <div class="md:col-span-4 space-y-2.5 text-sm">
+          <div class="text-xs font-extrabold uppercase tracking-wider text-safety">Direct Operations &amp; Dock Hotline</div>
+          <div class="font-bold text-white text-base">Sujith Kollerkandy — Founder &amp; Operations</div>
+          <div class="space-y-1 text-slate-300">
+            <div>Phone / Text: <a href="tel:6307086656" class="text-white font-bold hover:text-safety">(630) 708-6656</a></div>
+            <div>Email: <a href="mailto:sujith@packdockx.com" class="text-white hover:text-safety">sujith@packdockx.com</a></div>
+            <div>Web: <span class="text-slate-300">www.packdockx.com</span></div>
+          </div>
+          <div class="pt-2 text-xs text-slate-400">
+            No LTL Freight Fees • Net-30 Terms &amp; P-Card Ready • W-9 &amp; $2M COI On File
+          </div>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500">
+        <div>&copy; <span id="year"></span> PackDockX LLC • Plainfield, Illinois. All rights reserved.</div>
+        <div>Coming Soon to the Will County &amp; I-55 Industrial Corridor</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification for Add-to-Quote Feedback -->
+  <div id="toast-notification" class="fixed bottom-5 right-5 z-50 transform translate-y-24 opacity-0 transition-all duration-300 pointer-events-none">
+    <div class="bg-navy text-white border-l-4 border-safety px-4 py-3 rounded-xl shadow-2xl flex items-center gap-3 text-sm font-semibold">
+      <span class="w-2.5 h-2.5 rounded-full bg-safety"></span>
+      <span id="toast-message">Added to quote request</span>
+    </div>
+  </div>
+
+  <!-- Application Logic -->
+  <script>
+    // Core Stock Catalog Data
+    const CATALOG_ITEMS = [
+      {
+        id: 'wrap-hand',
+        category: 'wrap',
+        categoryLabel: 'Stretch Wrap',
+        title: '18" Hand Stretch Wrap (63–80 ga)',
+        specs: '18" Width × 1,500 ft • Cast & Blown Film • 4 Rolls/Case',
+        useCase: 'Manual pallet stabilization, LTL consolidation & sharp-corner loads.',
+        badge: 'High Turn'
+      },
+      {
+        id: 'wrap-machine',
+        category: 'wrap',
+        categoryLabel: 'Stretch Wrap',
+        title: '20" Machine Stretch Wrap (65–80 ga)',
+        specs: '20" Width × 5,000–6,000 ft • High Pre-Stretch (250%+) • 40–50 Rolls/Pallet',
+        useCase: 'Semi-automatic turntable and rotary-arm pallet wrappers.',
+        badge: 'Pallet Stock'
+      },
+      {
+        id: 'wrap-cold',
+        category: 'wrap',
+        categoryLabel: 'Stretch Wrap',
+        title: '20" Cold-Storage Blown Wrap',
+        specs: '20" Width • Freezer-Grade Blown Film • Clings down to −20°F',
+        useCase: 'Refrigerated docks, cold-chain food processors & humid environments.',
+        badge: 'Cold-Temp'
+      },
+      {
+        id: 'box-std',
+        category: 'boxes',
+        categoryLabel: 'RSC Shipping Boxes',
+        title: 'Standard RSC Shipping Cartons (32 ECT)',
+        specs: '12×12×12 • 16×12×12 • 18×12×12 • 20×16×12 • 24×18×18',
+        useCase: 'Everyday kitting, e-commerce fulfillment, co-packing & outbound parcel/LTL.',
+        badge: '5 Core Sizes'
+      },
+      {
+        id: 'box-ect44',
+        category: 'boxes',
+        categoryLabel: 'RSC Shipping Boxes',
+        title: 'ECT-44 Heavy-Duty Industrial Cartons',
+        specs: 'Single & Double-Wall Heavy Corrugated • High Edge-Crush Strength',
+        useCase: 'Machined metal parts, fasteners, dense components & heavy stacking.',
+        badge: 'Heavy-Duty'
+      },
+      {
+        id: 'tape-hotmelt',
+        category: 'tape',
+        categoryLabel: 'Carton Sealing Tape',
+        title: '2" Hot-Melt & Acrylic Sealing Tape',
+        specs: '2" × 110 yd Hand Rolls (36 rolls/case) • Clear & Tan • High Instant Tack',
+        useCase: 'High-speed manual pack stations & 100% recycled corrugated cartons.',
+        badge: 'Case Stock'
+      },
+      {
+        id: 'tape-cold',
+        category: 'tape',
+        categoryLabel: 'Carton Sealing Tape',
+        title: '2" Cold-Temp Freezer Grade Tape',
+        specs: '2" × 110 yd • Formulated Cold-Temperature Adhesive • 36 Rolls/Case',
+        useCase: 'Prevents tape pop-open in 34°F coolers and sub-zero blast freezers.',
+        badge: 'Freezer Grade'
+      },
+      {
+        id: 'tape-machine',
+        category: 'tape',
+        categoryLabel: 'Carton Sealing Tape',
+        title: '2" × 1,000-Yd Machine Tape Rolls',
+        specs: '2" × 1,000 yd (6 rolls/case) • Consistent Unwind & Tensile Strength',
+        useCase: 'Automated top-and-bottom uniform case sealers & continuous lines.',
+        badge: 'Line Ready'
+      }
+    ];
+
+    let activeFilter = 'all';
+    const selectedSkus = new Set();
+
+    // Render Catalog Cards
+    function renderCatalog() {
+      const grid = document.getElementById('catalog-grid');
+      const filtered = activeFilter === 'all'
+        ? CATALOG_ITEMS
+        : CATALOG_ITEMS.filter(item => item.category === activeFilter);
+
+      grid.innerHTML = filtered.map(item => {
+        const isSelected = selectedSkus.has(item.title);
+        return `
+          <div class="bg-white rounded-2xl border ${isSelected ? 'border-safety ring-2 ring-safety/20' : 'border-slate-200'} p-6 flex flex-col justify-between shadow-sm hover:shadow-md transition-all">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="text-[11px] font-extrabold uppercase tracking-wider text-navy bg-slate-100 px-2.5 py-1 rounded-md">
+                  ${item.categoryLabel}
+                </span>
+                <span class="text-[11px] font-extrabold uppercase tracking-wider text-safety bg-safety-light px-2.5 py-1 rounded-md">
+                  ${item.badge}
+                </span>
+              </div>
+              <h3 class="text-lg font-black text-navy leading-snug mb-2">${item.title}</h3>
+              <p class="text-xs font-semibold text-slate-700 bg-slate-50 border border-slate-200/80 rounded-lg px-3 py-2 mb-3">
+                ${item.specs}
+              </p>
+              <p class="text-sm text-slate-600 leading-relaxed mb-5">
+                ${item.useCase}
+              </p>
+            </div>
+
+            <button
+              type="button"
+              onclick="toggleSkuSelection('${item.title.replace(/'/g, "\\'")}')"
+              class="w-full py-3 px-4 rounded-xl text-sm font-extrabold transition-all flex items-center justify-center gap-2 cursor-pointer ${
+                isSelected
+                  ? 'bg-emerald-600 hover:bg-emerald-700 text-white'
+                  : 'bg-navy hover:bg-navy-light text-white'
+              }"
+            >
+              <span>${isSelected ? '✓ Added to Quote Request' : '+ Add to Quote Request'}</span>
+            </button>
+          </div>
+        `;
+      }).join('');
+    }
+
+    // Filter Tab Handler
+    function filterCatalog(category) {
+      activeFilter = category;
+      document.querySelectorAll('.filter-btn').forEach(btn => {
+        if (btn.dataset.filter === category) {
+          btn.className = 'filter-btn bg-navy text-white px-4 py-2.5 rounded-xl text-sm font-bold transition-all shadow-sm';
+        } else {
+          btn.className = 'filter-btn bg-white text-slate-700 hover:bg-slate-100 border border-slate-200 px-4 py-2.5 rounded-xl text-sm font-bold transition-all';
+        }
+      });
+      renderCatalog();
+    }
+
+    // Add / Remove SKU from Quote Selection
+    function toggleSkuSelection(title) {
+      if (selectedSkus.has(title)) {
+        selectedSkus.delete(title);
+        showToast(`Removed: ${title}`);
+      } else {
+        selectedSkus.add(title);
+        showToast(`Added to quote: ${title}`);
+      }
+      updateQuoteUI();
+      renderCatalog();
+    }
+
+    function clearSelectedSkus() {
+      selectedSkus.clear();
+      updateQuoteUI();
+      renderCatalog();
+    }
+
+    // Sync Badges, Tray Banner & Form Pills
+    function updateQuoteUI() {
+      const count = selectedSkus.size;
+      const navBadge = document.getElementById('nav-cart-badge');
+      const mobileBadge = document.getElementById('mobile-cart-badge');
+      const trayBanner = document.getElementById('quote-tray-banner');
+      const traySummary = document.getElementById('quote-tray-summary');
+      const pillsContainer = document.getElementById('selected-pills-container');
+      const clearBtn = document.getElementById('clear-skus-btn');
+
+      if (count > 0) {
+        navBadge.textContent = count;
+        navBadge.classList.remove('hidden');
+        mobileBadge.textContent = count;
+        mobileBadge.classList.remove('hidden');
+        trayBanner.classList.remove('hidden');
+        traySummary.textContent = `${count} SKU${count > 1 ? 's' : ''} staged for your local rate sheet / sample drop`;
+        clearBtn.classList.remove('hidden');
+
+        pillsContainer.innerHTML = Array.from(selectedSkus).map(sku => `
+          <span class="inline-flex items-center gap-1.5 bg-navy text-white text-xs font-bold px-3 py-1.5 rounded-lg">
+            <span>${sku}</span>
+            <button type="button" onclick="toggleSkuSelection('${sku.replace(/'/g, "\\'")}')" class="text-slate-300 hover:text-safety font-black ml-1" aria-label="Remove ${sku}">×</button>
+          </span>
+        `).join('');
+      } else {
+        navBadge.classList.add('hidden');
+        mobileBadge.classList.add('hidden');
+        trayBanner.classList.add('hidden');
+        clearBtn.classList.add('hidden');
+        pillsContainer.innerHTML = `<span class="text-xs text-slate-500 italic">No SKUs clicked from catalog yet — select above or type your sizes below.</span>`;
+      }
+    }
+
+    // Dispatch Priority Mode Toggle
+    function setUrgencyMode(mode) {
+      const input = document.getElementById('urgency-input');
+      const modes = {
+        route: {
+          label: 'Standard Route Delivery',
+          btnId: 'btn-mode-route',
+          activeClass: 'urgency-btn text-left p-4 rounded-xl border-2 border-navy bg-navy/5 transition-all'
+        },
+        emergency: {
+          label: '2-Hour Emergency Rescue',
+          btnId: 'btn-mode-emergency',
+          activeClass: 'urgency-btn text-left p-4 rounded-xl border-2 border-safety bg-safety-light transition-all'
+        },
+        sample: {
+          label: 'Free Sample / Local Rate Sheet',
+          btnId: 'btn-mode-sample',
+          activeClass: 'urgency-btn text-left p-4 rounded-xl border-2 border-emerald-600 bg-emerald-50/70 transition-all'
+        }
+      };
+
+      input.value = modes[mode].label;
+
+      Object.keys(modes).forEach(key => {
+        const btn = document.getElementById(modes[key].btnId);
+        if (key === mode) {
+          btn.className = modes[key].activeClass;
+        } else {
+          btn.className = 'urgency-btn text-left p-4 rounded-xl border-2 border-slate-200 bg-white hover:border-slate-300 transition-all';
+        }
+      });
+    }
+
+    // Toast Helper
+    let toastTimeout;
+    function showToast(message) {
+      const toast = document.getElementById('toast-notification');
+      const msgEl = document.getElementById('toast-message');
+      msgEl.textContent = message;
+      toast.classList.remove('translate-y-24', 'opacity-0');
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        toast.classList.add('translate-y-24', 'opacity-0');
+      }, 2400);
+    }
+
+    // Form Submission Handler
+    document.getElementById('quote-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+
+      const urgency = document.getElementById('urgency-input').value;
+      const company = document.getElementById('company-name').value.trim();
+      const city = document.getElementById('facility-city').value;
+      const contact = document.getElementById('contact-name').value.trim();
+      const contactInfo = document.getElementById('contact-phone-email').value.trim();
+      const notes = document.getElementById('selected-items-notes').value.trim();
+      const skuList = Array.from(selectedSkus);
+
+      const confirmTitle = document.getElementById('confirm-title');
+      const confirmBody = document.getElementById('confirm-body');
+
+      confirmTitle.textContent = urgency === '2-Hour Emergency Rescue'
+        ? `Priority Dock Rescue Logged for ${company}`
+        : `Local Quote & Stock Request Confirmed for ${company}`;
+
+      const itemsSummary = skuList.length > 0
+        ? ` Selected SKUs: ${skuList.join(', ')}.`
+        : (notes ? ` Notes: "${notes}".` : '');
+
+      confirmBody.textContent = `Thanks, ${contact} (${city}). Sujith Kollerkandy at PackDockX has logged your "${urgency}" request and will follow up at ${contactInfo} shortly.${itemsSummary}`;
+
+      document.getElementById('quote-form').classList.add('hidden');
+      document.getElementById('form-confirmation').classList.remove('hidden');
+      document.getElementById('form-confirmation').scrollIntoView({ behavior: 'smooth', block: 'center' });
+    });
+
+    function resetQuoteForm() {
+      document.getElementById('quote-form').reset();
+      clearSelectedSkus();
+      setUrgencyMode('route');
+      document.getElementById('form-confirmation').classList.add('hidden');
+      document.getElementById('quote-form').classList.remove('hidden');
+    }
+
+    // Initialize on load
+    document.getElementById('year').textContent = new Date().getFullYear();
+    renderCatalog();
+  </script>
+</body>
+</html>
